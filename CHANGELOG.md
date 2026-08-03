@@ -1,5 +1,12 @@
 # Changelog
 
+### 14.0.1
+
+- Added v14 support.
+- Removed AI generated banner and cover art to comply with FoundryVTT's policy.
+Unfortunately, at this time there is no suitable replacement for these images.
+- I believe some 2024 components still need to be added - I hope to address that at a later date.
+
 ### 13.0.1
 
 Added v13 support.
