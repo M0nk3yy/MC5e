@@ -12,6 +12,6 @@ This is a simple module that adds a `Material Components` compendium. This compe
 
 The majority of items are created as basic "Loot" type items, with some minor exceptions such as jewellery which have been made as equippable trinkets. The majority of items do not have text descriptions or weight values. A sample screenshot of some of the items is shown below.
 
-![image](https://github.com/M0nk3yy/MC5e/assets/66137312/61aa0db7-f87d-46ad-a2af-311164e2eab5)
+<img width="342" height="505" alt="image" src="https://github.com/user-attachments/assets/e20629d7-1924-4eb8-9cb4-4bdb4a268ca1" />
 
 If you notice any issues, spelling mistakes, or have any further suggestions you can either log them on GitHub, or contact @Monkeyy on the FoundryVTT Discord server.
