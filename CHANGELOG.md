@@ -1,5 +1,11 @@
 # Changelog
 
+### 14.0.2
+
+- Fixed the compendium pack path for the LevelDB format used by modern FoundryVTT versions.
+- Removed obsolete placeholder media fields from `module.json`.
+- Added Git attributes to ensure compendium database files are treated as binary.
+
 ### 14.0.1
 
 - Added v14 support.

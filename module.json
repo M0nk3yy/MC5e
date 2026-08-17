@@ -1,7 +1,7 @@
 {
 	"id": "MC5e",
 	"title": "Material Components",
-	"version": "14.0.1",
+	"version": "14.0.2",
 	"compatibility": {
 		"minimum": "14",
 		"verified": "14",
@@ -27,32 +27,19 @@
 		"name": "MC5e",
 		"type": "Item",
 		"system": "dnd5e",
-		"path": "packs/mc5e.db",
-		"//removed_banner": "modules/MC5e/images/MC5e-Compendium-Banner.webp",
+		"path": "packs/mc5e",
 		"ownership": {
 			"PLAYER": "OBSERVER",
 			"ASSISTANT": "OWNER"
 		}
 	}],
 	"changelog": "https://github.com/M0nk3yy/MC5e/blob/main/CHANGELOG.md",
-	"manifest": "https://github.com/M0nk3yy/MC5e/releases/download/14.0.1/module.json",
-	"download": "https://github.com/M0nk3yy/MC5e/releases/download/14.0.1/module.zip",
+	"manifest": "https://github.com/M0nk3yy/MC5e/releases/download/14.0.2/module.json",
+	"download": "https://github.com/M0nk3yy/MC5e/releases/download/14.0.2/module.zip",
 	"license": "https://github.com/M0nk3yy/MC5e/blob/main/LICENSE",
 	"readme": "https://github.com/M0nk3yy/MC5e/tree/main",
 	"bugs": "https://github.com/M0nk3yy/MC5e/issues",
-	"media": [{
-			"type": "cover",
-			"//removed_url": "https://raw.githubusercontent.com/M0nk3yy/MC5e/main/images/MC5e-Bazaar-Banner.webp",
-			"loop": false,
-			"flags": {}
-		},
-		{
-			"type": "setup",
-			"//removed_url": "modules/MC5e/images/MC5e-Setup-Banner.webp",
-			"loop": false,
-			"flags": {}
-		}
-	],
+	"media": [],
 	"flags": {
 		"dnd5e": {
 			"sourceBooks": {
